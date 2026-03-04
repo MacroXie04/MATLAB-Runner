@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.matlab-runner.sock
+.matlab-runner.pid
+.matlab-history.db
+.logs/
+*.egg-info/
