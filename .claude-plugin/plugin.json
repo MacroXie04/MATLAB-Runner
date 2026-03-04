@@ -1,0 +1,8 @@
+{
+  "name": "matlab-runner",
+  "description": "MATLAB job runner with resource-aware scheduling, TUI dashboard, and Simulink support",
+  "version": "0.1.0",
+  "author": {
+    "name": "hongzhe"
+  }
+}

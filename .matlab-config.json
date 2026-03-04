@@ -1,0 +1,21 @@
+{
+  "matlab_path": "matlab",
+  "default_cores": 1,
+  "default_memory_mb": 2048,
+  "simulink_cores": 4,
+  "simulink_memory_mb": 4096,
+  "max_concurrent_jobs": 0,
+  "license_slots": 0,
+  "timeout_seconds": 3600,
+  "auto_run": "queue",
+  "cpu_reserve": 2,
+  "mem_fraction": 0.85,
+  "mem_pressure_pause": 10.0,
+  "mem_pressure_resume": 20.0,
+  "log_colors": true,
+  "timestamp_format": "%H:%M:%S",
+  "status_refresh_interval_s": 2.0,
+  "tmux_pane_size": "40%",
+  "cpu_affinity": true,
+  "history_retention_days": 30
+}
